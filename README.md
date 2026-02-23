@@ -7,3 +7,4 @@ Development has moved to a new repository, where you can find the latest version
 👉 [https://github.com/traccar/traccar-client](https://github.com/traccar/traccar-client)
 
 No further development will take place here. Please use the new repository for issues, pull requests, and the latest code.
+
